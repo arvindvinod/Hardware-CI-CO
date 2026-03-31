@@ -1,0 +1,6 @@
+{
+    "name": "my-app",
+    "scripts": {
+      "heroku-postbuild": "cd app && npm install && npm run build"
+    }
+  }

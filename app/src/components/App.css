@@ -1,0 +1,149 @@
+/* src/App.css */
+.login-page, .App{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.HW-page, .App{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 175vh;
+}
+
+#logo{
+  width: auto;
+  height: 10%;
+  padding-right: 10px;
+  padding-bottom: 15px;
+}
+
+#project_submit{
+  margin-top: 15px;
+  width: 272px;
+}
+
+#username{
+  padding-right: 18.5px;
+}
+
+#userid{
+  padding-right: 30.5px;
+}
+
+#password{
+  padding-right: 21px;
+}
+
+.login-page form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-page input,
+.login-page button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 20px;
+  margin-left: 50px;
+}
+
+input {
+  padding: 10px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 250px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #e96004;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#hardwareLogOut{
+  margin-top: 55px;
+  width: 250px;
+}
+
+#AccountLogOut{
+  margin-top: 55px;
+  margin-left: 25px;
+  width: 250px;
+}
+
+button:hover {
+  background-color: #b53c04;
+}
+.text-above {
+  font-size:  32px;
+  text-align: left; 
+  margin-left: 50px; 
+  margin-top: 50px;
+}
+
+#split {
+  width: 100%;
+  height: auto;
+  display: flex;
+}
+
+.left {
+  flex: 25%;
+}
+
+.right {
+  flex: 25%;
+  margin-right: 55px;
+}
+
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+#HW_heading{
+  text-align: center;
+  margin-top: 1px;
+  border: 3px solid black;
+}
+
+#boxed{
+  margin-left: 55px;
+  border: 2px solid black;
+}
+
+.boxed{
+  margin-bottom: 45px;
+}
+
+#checking{
+  width: 150px;
+  margin-top: 5px;
+}
+#request{
+  margin-right: 10px;
+}
+#final_buttons{
+  margin-top: 125px;
+}

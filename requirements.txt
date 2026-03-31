@@ -1,0 +1,6 @@
+Flask
+pymongo[srv]
+Flask-PyMongo
+gunicorn
+python-dotenv
+flask-cors
